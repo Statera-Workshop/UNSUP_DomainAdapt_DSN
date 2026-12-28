@@ -1,0 +1,17 @@
+{
+ "name": "uab_dsn",
+ "group": "B5",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "target test accuracy",
+ "value": 0.2069,
+ "chance": 0.043,
+ "first10_loss": 0.83495,
+ "last10_loss": 0.05418,
+ "gpu_h": 0.023,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 12:40",
+ "notes": "DSN (Bousmalis et al. 2016): shared encoder + private source / target encoders, shared decoder on [shared + private] codes, losses: source CE + 0.1 reconstruction + 0.05 difference (soft orthogonality) + 0.25 DANN similarity on the shared codes; 4000 steps, logged loss = source CE; seed 777"
+}
